@@ -1,3 +1,11 @@
+> **Historical snapshot (archived).** This repository preserves the public
+> source snapshot associated with TrialDiff event-class v0.1.1
+> ([Zenodo DOI 10.5281/zenodo.20816639](https://doi.org/10.5281/zenodo.20816639)),
+> which carries [Erratum E1](https://github.com/AMBRA7592/trialdiff/blob/main/ERRATA.md).
+> Do not use v0.1.1 for corrected event-class counts. Active development and
+> the canonical source are at [AMBRA7592/trialdiff](https://github.com/AMBRA7592/trialdiff);
+> the corrected v0.1.2 dataset is [10.5281/zenodo.21755258](https://doi.org/10.5281/zenodo.21755258).
+
 # TrialDiff
 
 TrialDiff turns public ClinicalTrials.gov protocol-amendment history into
